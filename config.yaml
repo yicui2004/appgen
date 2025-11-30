@@ -1,0 +1,33 @@
+# AppGen Configuration
+# Model providers can be switched by changing the model strings
+
+models:
+  # Main code generation model
+  code_gen: "gemini/gemini-3-pro-preview"
+
+  # Journey and test generation
+  journey_gen: "gemini/gemini-3-pro-preview"
+
+  # Code evaluation/judge
+  judge: "gemini/gemini-3-pro-preview"
+
+  # Fast model for runtime textGen API (for generated apps)
+  fast: "gemini/gemini-3-pro-preview"
+
+  # Image generation model (for generated apps)
+  image_gen: "imagen-4.0-generate-001"
+
+# Generation settings
+generation:
+  max_iterations: 3
+
+# Server settings
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+# Storage paths
+storage:
+  database: "data/appgen.db"
+  chroma: "data/chroma"
+  generated: "generated"
